@@ -18,4 +18,5 @@
 Зачем это нужно? Вариант "ПРИНЯТЬ" нужен в тех случаях, когда нет необходимости выводить сервер наружу и для поддержки всех протоколов и устройств GPS, которые имеются на сервисе livegpstracks.com.
 
 Ссылка на репозиторий https://github.com/directman66/majordomo-livegpstracks
+
 Ссылка на форум http://majordomo.smartliving.ru/forum/viewtopic.php?f=5&t=5406
